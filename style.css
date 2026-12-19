@@ -1,1 +1,14 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  background: #17151d;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #d58aff;
+}
